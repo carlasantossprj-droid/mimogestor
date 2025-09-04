@@ -1,0 +1,34 @@
+{
+  "todos": {
+    "Coordinator": {
+      "1": {
+        "id": "1",
+        "content": "Corrigir implementação do PIX real",
+        "details": "Implementar corretamente a integração com a API Goat Pay para geração do PIX verdadeiro. Garantir que o token está correto e a função create_or_fetch_pix está funcionando perfeitamente",
+        "status": "completed",
+        "priority": "high"
+      },
+      "2": {
+        "id": "2",
+        "content": "Implementar atualizações em tempo real",
+        "details": "Configurar Supabase Realtime para que quando o admin confirmar pagamento, a página do cliente atualize automaticamente sem refresh. Implementar listeners para mudanças na tabela orders",
+        "status": "completed",
+        "priority": "high"
+      },
+      "3": {
+        "id": "3",
+        "content": "Melhorar layout da página de rastreamento",
+        "details": "1) Diminuir altura da barra de progresso de pedidos, 2) Subir a seção do PIX para posição mais alta na página, 3) Manter informações do motoboy sempre visíveis no topo",
+        "status": "completed",
+        "priority": "medium"
+      },
+      "4": {
+        "id": "4",
+        "content": "Testar e validar todas as funcionalidades",
+        "details": "Testar fluxo completo: criação de pedido → geração PIX → pagamento confirmado → atualização automática da página do cliente",
+        "status": "in_progress",
+        "priority": "medium"
+      }
+    }
+  }
+}
